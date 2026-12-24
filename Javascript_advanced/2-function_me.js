@@ -1,8 +1,8 @@
 function welcomeMessage(fullName) {
     return function() {
-        alert(`Welcome ${fullName}!`)
+        alert(`Welcome ${fullName}`)
     }
 }
 let guillaume = welcomeMessage("Guillaume")
 let alex = welcomeMessage("Alex")
-let fred = welcomeMessage("fred")
+let fred = welcomeMessage("Fred")
