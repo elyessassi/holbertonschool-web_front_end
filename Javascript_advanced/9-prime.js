@@ -22,7 +22,7 @@ function countPrimeNumbers() {
         }
     }
     test()
-    console.log(primenumbers)
+    return(primenumbers)
 }
 countPrimeNumbers()
 console.log(`Execution time of printing countPrimeNumbers was ${performance.now()} milliseconds.`)
