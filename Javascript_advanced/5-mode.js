@@ -30,9 +30,10 @@ function main() {
     b3.setAttribute("id", "screamModeid")
     document.body.appendChild(b3)
 
-    b2.addEventListener("click", darkMode)
-    b1.addEventListener("click", spooky)
-    b3.addEventListener("click", screamMode)
+    b2.onclick = darkMode
+    b1.onclick = spooky 
+    b3.onclick = screamMode
+    
 }
 
 
